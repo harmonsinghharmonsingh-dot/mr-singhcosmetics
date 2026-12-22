@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">MR.singh</string>
+    <string name="brand_wordmark">MR.singh</string>
+    <string name="brand_tagline">Atelier of Luxury Cosmetics</string>
+    <string name="cd_brand_logo">MR.singh emblem logo</string>
+    <string name="cd_open_bag">Open shopping bag</string>
+    <string name="cd_open_admin">Open admin area</string>
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_pick_photo">Choose product picture</string>
+    <string name="hero_kicker">SIGNATURE COLLECTION</string>
+    <string name="hero_title">Crafted for Luminous Rituals</string>
+    <string name="hero_subtitle">Curated skincare, velvet lip colour, and silk-finish complexion essentials.</string>
+    <string name="hero_cta">Explore Collection</string>
+    <string name="admin_gate_title">Admin Area</string>
+    <string name="admin_gate_subtitle">Enter your administrator password to manage orders and publish cosmetics.</string>
+    <string name="admin_password_label">Password</string>
+    <string name="admin_password_error">Incorrect password. Please try again.</string>
+    <string name="admin_unlock_cta">Unlock Admin</string>
+    <string name="admin_tab_orders">Orders</string>
+    <string name="admin_tab_publish">Publish Cosmetic</string>
+    <string name="orders_empty_title">No orders placed yet</string>
+    <string name="orders_empty_hint">When customers complete checkout with shipping details, their orders will appear here.</string>
+    <string name="publish_cta">Publish to Store</string>
+    <string name="checkout_place_order">Place Order</string>
+    <string name="bag_empty_title">Your bag is empty</string>
+    <string name="bag_empty_hint">Add MR.singh beauty essentials from the storefront to place an order.</string>
+</resources>

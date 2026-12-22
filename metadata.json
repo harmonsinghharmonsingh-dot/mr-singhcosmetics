@@ -1,0 +1,6 @@
+{
+  "name": "MR.singh",
+  "description": "Luxury cosmetics storefront where customers browse and order beauty essentials and admins publish products and manage orders with shipping details.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
